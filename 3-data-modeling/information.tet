@@ -1,0 +1,15 @@
+//! object data create wey
+
+{
+    "name":"user 3",
+    "email":"user 3@gmail.com",
+    "age":29,
+    "Profile":{"bio":"Developer","Learn":"JSExpress"}
+}
+
+// array data  create wey
+{
+    "name":"user 3",
+    "email":"user 3@gmail.com",
+    "learn":["js","express","react","mongoBD"]
+}

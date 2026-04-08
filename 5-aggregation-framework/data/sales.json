@@ -1,0 +1,69 @@
+[
+    {
+        "year":2023,
+        "region":"North",
+        "amount":1600,
+        "customer":"Alice",
+        "transactions":[
+            {"item":"Laptop","amount":1550},
+            {"item":"Mouse", "amount":50}
+        ]
+    },
+    {
+        "year":2023,
+        "region":"South",
+        "amount":1200,
+        "customer":"Bob",
+        "transactions":[
+            {"item":"Laptop","amount":1200}
+        ]
+    },
+    {
+        "year":2023,
+        "region":"East",
+        "amount":570,
+        "customer":"Charlie",
+        "transactions":[
+            {"item":"Laptop","amount":570}
+        ]
+    },
+    {
+        "year":2023,
+        "region":"West",
+        "amount":350,
+        "customer":"David",
+        "transactions":[
+            {"item":"Monitor","amount":350}
+        ]
+    },
+    {
+        "year":2023,
+        "region":"South",
+        "amount":190,
+        "customer":"Frank",
+        "transactions":[
+            {"item":"Headphones","amount":140},
+            {"item":"Mouse", "amount":50}
+        ]
+    },
+    {
+        "year":2023,
+        "region":"North",
+        "amount":1350,
+        "customer":"Alice",
+        "transactions":[
+            {"item":"Laptop","amount":1300},
+            {"item":"Mouse", "amount":50}
+        ]
+    },{
+        "year":2023,
+        "region":"West",
+        "amount":1800,
+        "customer":"Monk",
+        "transactions":[
+            {"item":"Laptop","amount":1350},
+            {"item":"Phone", "amount":450}
+        ]
+    }
+
+]
